@@ -1,7 +1,8 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import LinkedinIcon from "../components/LinkedinIcon.astro";
-import TwitterIcon from "../components/TwitterIcon.astro";
+import GithubIcon from "../components/GithubIcon.astro";
+import XIcon from "../components/XIcon.astro";
 import WebsiteIcon from "../components/WebsiteIcon.astro";
 
 import "../styles/global.css";
@@ -9,135 +10,136 @@ import "../styles/global.css";
 
 <Layout>
     <main>
-        <h1 class="hidden">Francesc Vila Subias | Full-stack developer</h1>
+        <h1 class="hidden">Francesc Vila Subias | Full-stack Developer</h1>
         <div
             class="w-[21cm] h-[29.7cm] flex space-x-[0.5cm] print:border-none border border-gray-300 print:m-0 mx-auto sm:my-4 p-[1.3cm] bg-white shadow-sm print:shadow-none"
         >
             <aside class="w-[5.6cm] h-full flex flex-col space-y-[0.2cm]">
                 <div class="h-[12.7cm] w-full overflow-hidden">
-                    <img height="480" src="/images/profile.webp" class="bg-[#ECECEC] h-full w-full object-cover" />
+                    <img
+                        height="480"
+                        src="/images/profile.webp"
+                        alt="Francesc Vila Subias"
+                        class="bg-[#ECECEC] h-full w-full object-cover"
+                    />
                 </div>
                 <div class="bg-[#F9F9F9] flex-grow w-full"></div>
                 <div class="bg-[#DFDFDF] flex-grow w-full"></div>
             </aside>
 
-            <div class="flex w-[13.2cm] flex-col space-y-3">
+            <div class="flex w-[13.2cm] flex-col space-y-3 text-[15px] leading-[1.35]">
                 <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Contact information</h2>
+                    <h2 class="font-bold mb-1 text-[17px]">Contact Information</h2>
 
                     <article>
-                        <p>Francesc Vila Subias</p>
-                        <p>Born in Barcelona, based in <a href="https://japan.fvila.dev/" target="_blank">日本</a></p>
-                        <p><a href="mailto:francescvilasubias@gmail.com">francescvilasubias@gmail.com</a></p>
-                        <p><a href="tel:+34688972221">(+34) 688 97 22 21</a></p>
+                        <p class="font-bold">Francesc Vila Subias</p>
+                        <p>
+                            Full-stack Developer based in
+                            <a href="https://japan.fvila.dev/" target="_blank">日本</a>
+                        </p>
+                        <p><a href="mailto:francesc@vilasubias.studio">francesc@vilasubias.studio</a></p>
+                        <p><a href="tel:+817090562746">+81 70 9056 2746</a></p>
+                        <p>Open to remote, hybrid, and relocation opportunities.</p>
                     </article>
 
-                    <nav class="flex py-2">
+                    <nav class="flex items-center gap-1 py-2">
                         <a
                             href="https://www.linkedin.com/in/francesc-vila-full-stack-engineer/"
                             target="_blank"
-                            class="mr-1"
+                            aria-label="LinkedIn"
                         >
                             <LinkedinIcon />
                         </a>
-                        <a href="https://x.com/__queco" target="_blank">
-                            <TwitterIcon />
+                        <a href="https://github.com/quecot/" target="_blank" aria-label="GitHub">
+                            <GithubIcon />
                         </a>
-                        <a href="https://fvila.dev" target="_blank">
+                        <a href="https://x.com/__queco" target="_blank" aria-label="X">
+                            <XIcon />
+                        </a>
+                        <a href="https://fvila.dev" target="_blank" aria-label="Portfolio">
                             <WebsiteIcon />
                         </a>
                     </nav>
                 </section>
 
                 <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Job experience</h2>
+                    <h2 class="font-bold mb-1 text-[17px]">Professional Summary</h2>
 
-                    <article class="space-y-5">
-                        <section class="space-y-1">
-                            <header>
-                                <p>
-                                    <span class="font-bold">Full-stack Developer</span>
-                                    <span class="text-[#565656]">[February 2025 - Present]</span>
-                                </p>
-                                <p class="font-medium">
-                                    Business Insights S.L. - IAM Project for a Global Top-10 Insurance Company
-                                </p>
-                            </header>
-
-                            <h3 class="text-[#565656]">Achievements</h3>
-                            <ul class="list-disc ml-6">
-                                <li>
-                                    Built <span class="font-medium">B2E IAM applications</span>, integrating
-                                    <span class="font-medium">Active Directory</span> authentication and LDAP.
-                                </li>
-                                <li>
-                                    Developed Java 8 & Java 17 microservices with
-                                    <span class="font-medium">Spring Boot</span> and
-                                    <span class="font-medium">Tomcat JSPs</span>.
-                                </li>
-                                <li>
-                                    Worked with security and DevOps teams to align IAM solutions with business needs.
-                                </li>
-                            </ul>
-
-                            <h3 class="text-[#565656]">Learnings</h3>
-                            <ul class="list-disc ml-6">
-                                <li>Enterprise-scale IAM and security best practices.</li>
-                                <li>Designing scalable, high-performance microservices.</li>
-                            </ul>
-                        </section>
-
-                        <section class="space-y-1">
-                            <header>
-                                <p>
-                                    <span class="font-bold">Full-stack Engineer</span>
-                                    <span class="text-[#565656]">[July 2023 - January 2025]</span>
-                                </p>
-                                <p class="font-medium">Doctodata S.L.</p>
-                            </header>
-
-                            <h3 class="text-[#565656]">Achievements</h3>
-                            <ul class="list-disc ml-6">
-                                <li>
-                                    Led multiple <span class="font-medium">B2B Alfresco</span> software implementation projects.
-                                </li>
-                                <li>
-                                    Full-stack <span class="font-medium">web development</span> with
-                                    <span class="font-medium">Angular, Vue.js and Nuxt</span>.
-                                </li>
-                                <li>
-                                    Integrated <span class="font-medium">AI</span> to multiple projects, including
-                                    <span class="font-medium">ChatGPT's API</span> and RAG with vector embeddings.
-                                </li>
-                                <li>
-                                    Developed <span class="font-medium">Java 17</span>
-                                    CLI and desktop applications and microservices with
-                                    <span class="font-medium">Spring Boot</span>.
-                                </li>
-                                <li>Mentored four interns successfully.</li>
-                                <li>
-                                    Implemented good practices including Git, Semantic Versioning, Java Application
-                                    testing.
-                                </li>
-                            </ul>
-
-                            <h3 class="text-[#565656]">Learnings</h3>
-                            <ul class="list-disc ml-6">
-                                <li>Maintained and updated legacy Java projects.</li>
-                                <li>
-                                    Developed proficiency in databases, user authentication, and web development with
-                                    <span class="font-medium">Nuxt 3, TailwindCSS, Vue</span>, and
-                                    <span class="font-medium">PostgreSQL</span>.
-                                </li>
-                                <li>
-                                    Acquired <span class="font-medium">Docker</span> skills for
-                                    <span class="font-medium">containerizing applications</span> and
-                                    <span class="font-medium">orchestrating deployments</span>.
-                                </li>
-                            </ul>
-                        </section>
+                    <article>
+                        <p>
+                            Full-stack Developer with 3+ years of experience building Java/Spring Boot microservices,
+                            Vue/Nuxt and Angular frontends, IAM applications, and B2B enterprise software. Experienced
+                            with LDAP, Active Directory authentication, PostgreSQL, Docker, CI/CD, cloud platforms, and
+                            AI integrations including OpenAI API, RAG pipelines, and vector embeddings. Focused on
+                            full-stack enterprise software roles with strong frontend ownership.
+                        </p>
                     </article>
                 </section>
+
+                <section>
+                    <h2 class="font-bold mb-1 text-[17px]">Professional Experience</h2>
+
+                    <article class="space-y-4">
+                        <section class="space-y-1">
+                            <header>
+                                <p class="font-bold">
+                                    Full-stack Developer | Business Insights S.L. | February 2025 - Present
+                                </p>
+                                <p class="font-medium">IAM Project for Global Top-10 Insurance Company</p>
+                            </header>
+
+                            <ul class="list-disc ml-5">
+                                <li>
+                                    Built B2E IAM applications for a global top 10 insurance company, integrating
+                                    Active Directory authentication, LDAP directories, and enterprise identity workflows.
+                                </li>
+                                <li>
+                                    Developed Java 8 and Java 17 microservices with Spring Boot and Tomcat JSPs for
+                                    scalable IAM platform features.
+                                </li>
+                                <li>
+                                    Designed REST API and backend integration workflows with security and DevOps teams,
+                                    aligning enterprise software delivery with authentication and compliance needs.
+                                </li>
+                                <li>
+                                    Applied enterprise-scale IAM, security best practices, and high-performance
+                                    microservice patterns in a regulated insurance environment.
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section class="space-y-1">
+                            <header>
+                                <p class="font-bold">Full-stack Engineer | Doctodata S.L. | July 2023 - January 2025</p>
+                            </header>
+
+                            <ul class="list-disc ml-5">
+                                <li>
+                                    Led multiple B2B Alfresco implementation projects, coordinating requirements,
+                                    development, deployment, and client delivery.
+                                </li>
+                                <li>
+                                    Delivered full-stack web applications with Angular, Vue.js, Nuxt 3, TypeScript,
+                                    Tailwind CSS, PostgreSQL, Docker, and CI/CD-oriented deployment practices.
+                                </li>
+                                <li>
+                                    Integrated AI features into enterprise document and workflow projects using OpenAI
+                                    API, RAG pipelines, and vector embeddings.
+                                </li>
+                                <li>
+                                    Developed Java 17 CLI, desktop, and Spring Boot microservice applications while
+                                    maintaining and updating legacy Java projects.
+                                </li>
+                                <li>
+                                    Mentored 4 team members during internships and implemented engineering practices
+                                    including Git, Semantic Versioning, JUnit testing, and Selenium-based quality checks.
+                                </li>
+                            </ul>
+                        </section>
+
+                    </article>
+                </section>
+
             </div>
         </div>
 
@@ -150,42 +152,24 @@ import "../styles/global.css";
                 <div class="bg-[#ECECEC] flex-grow w-full"></div>
             </aside>
 
-            <div class="flex w-[16cm] flex-col space-y-[0.4cm]">
+            <div class="flex w-[16cm] flex-col space-y-[0.7cm] text-[16px] leading-[1.35]">
                 <section>
-                    <article class="space-y-5">
+                    <article>
                         <section class="space-y-1">
                             <header>
-                                <p>
-                                    <span class="font-bold">Full-stack Developer</span>
-                                    <span class="text-[#565656]">[June 2022 - April 2023]</span>
+                                <p class="font-bold">
+                                    Full-stack Developer, Freelance | Media Arts Studio | June 2022 - April 2023
                                 </p>
-                                <p class="font-medium">Media Arts Studio (freelance)</p>
                             </header>
 
-                            <h3 class="text-[#565656]">Achievements</h3>
-                            <ul class="list-disc ml-6">
+                            <ul class="list-disc ml-5">
                                 <li>
-                                    Overhauled and modernized a full-stack web application for dubbing project
-                                    management, focusing on enhancing <span class="font-medium">UI</span> and
-                                    <span class="font-medium">UX</span>.
+                                    Modernized a full-stack dubbing project management application with React, Vue, Nuxt
+                                    3, Supabase, PostgreSQL, Docker-based local testing, and improved UI/UX.
                                 </li>
                                 <li>
-                                    Engineered a web app solution to optimize SRT subtitle matching across various media
-                                    projects, improving accuracy and workflow.
-                                </li>
-                            </ul>
-
-                            <h3 class="text-[#565656]">Learnings</h3>
-                            <ul class="list-disc ml-6">
-                                <li>
-                                    Advanced my proficiency in <span class="font-medium">React, Vue, Nuxt 3</span>, and
-                                    Supabase (<span class="font-medium">PostgreSQL</span>), deepening my understanding
-                                    of <span class="font-medium">CSS</span> frameworks like
-                                    <span class="font-medium">Tailwind</span> for modern web development.
-                                </li>
-                                <li>
-                                    Leveraged <span class="font-medium">Docker</span> containers for local development and
-                                    testing.
+                                    Engineered a web application for SRT subtitle matching across media projects,
+                                    improving matching accuracy and workflow efficiency.
                                 </li>
                             </ul>
                         </section>
@@ -193,70 +177,73 @@ import "../styles/global.css";
                 </section>
 
                 <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Formal education</h2>
+                    <h2 class="font-bold mb-1 text-[17px]">Technical Skills</h2>
 
-                    <article class="flex flex-col space-y-2">
+                    <article class="space-y-1">
+                        <p><span class="font-bold">Languages:</span> Java, TypeScript, JavaScript, Python, C, C#, Bash</p>
+                        <p>
+                            <span class="font-bold">Frontend:</span> Vue.js, Nuxt, Angular, React, Next.js, HTML, CSS,
+                            Tailwind CSS, Vite
+                        </p>
+                        <p>
+                            <span class="font-bold">Backend:</span> Spring Boot, Node.js, Express.js, FastAPI, Maven,
+                            REST APIs, Microservices, Tomcat JSP
+                        </p>
+                        <p><span class="font-bold">Databases:</span> PostgreSQL, SQLite, MySQL, MongoDB, Supabase</p>
+                        <p>
+                            <span class="font-bold">DevOps & Cloud:</span> Docker, Git, GitHub, CI/CD, AWS, Azure,
+                            Google Cloud Platform, Linux
+                        </p>
+                        <p>
+                            <span class="font-bold">Testing & Quality:</span> JUnit, Selenium, Vitest, ESLint, Prettier,
+                            Semantic Versioning
+                        </p>
+                        <p><span class="font-bold">AI & Search:</span> OpenAI API, RAG, Vector Embeddings, ChatGPT API</p>
+                        <p>
+                            <span class="font-bold">Enterprise:</span> Alfresco, IAM, LDAP, Active Directory,
+                            Enterprise Software, B2B, Document Management
+                        </p>
+                    </article>
+                </section>
+
+                <section>
+                    <h2 class="font-bold mb-1 text-[16px]">Education</h2>
+
+                    <article class="flex flex-col space-y-1">
                         <span>
-                            <p>Bachelor's in Computer Engineering at Universitat Oberta de Catalunya</p>
+                            <p class="font-medium">
+                                Bachelor's in Computer Engineering | Universitat Oberta de Catalunya
+                            </p>
                             <p class="text-[#565656]">2022 - Present (in progress)</p>
                         </span>
 
                         <span>
-                            <p>Bachelor's in Pedagogy at Universitat Autònoma de Barcelona</p>
+                            <p class="font-medium">Bachelor's in Pedagogy | Universitat Autònoma de Barcelona</p>
                             <p class="italic">Special Award for Academic Excellence</p>
                             <p class="text-[#565656]">2019 - 2023</p>
-                        </span>
-
-                        <span>
-                            <p>Bachelor's in Industrial Engineering at Universitat Politècnica de Catalunya</p>
-                            <p class="text-[#565656]">2017 - 2019 (not completed)</p>
                         </span>
                     </article>
                 </section>
 
                 <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Languages</h2>
+                    <h2 class="font-bold mb-1 text-[16px]">Languages</h2>
 
                     <article>
                         <p>Spanish - Native level (C2)</p>
                         <p>Catalan - Native level (C2)</p>
                         <p>English - Professional level (C1)</p>
-                        <p>Japanese - Elementary level (N4)</p>
+                        <p>Japanese - Intermediate level (N3)</p>
                     </article>
                 </section>
 
                 <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Technologies I've used and love</h2>
+                    <h2 class="font-bold mb-1 text-[16px]">Volunteer Experience</h2>
 
                     <article>
+                        <p class="font-medium">Branch Leader | Agrupament Escolta i Guia Sant Ignasi | 2019 - 2021</p>
                         <p>
-                            TypeScript (4 years of experience), Node.js (4 YOE), Java (3 YOE), Spring Boot, Maven,
-                            Vue.js (4 YOE), Nuxt, tailwindcss, PostgreSQL, SQLite, Supabase, Vite, Git, GitHub, Docker,
-                            HTML, CSS, Figma, VueUse, Vitest and Linux.
-                        </p>
-                    </article>
-                </section>
-
-                <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Other technologies I've worked with</h2>
-
-                    <article>
-                        <p>
-                            Alfresco, Selenium, JUnit, Swing, Angular, MySQL, MongoDB, JavaScript, C, Python, C#,
-                            dotnet, React, Next.js, Express.js, FastAPI, Prettier, ESLint, Microsoft Azure, Google Cloud
-                            Platform, AWS, OpenAI, bash, CI/CD, Slack...
-                        </p>
-                    </article>
-                </section>
-
-                <section>
-                    <h2 class="font-bold mb-1 text-[17px]">More about me</h2>
-
-                    <article>
-                        <p>
-                            I've been a scout all my life and volunteered as a branch leader at Agrupament Escolta i
-                            Guia Sant Ignasi for three years (2019-2021). Scout values are a core part of my identity
-                            and are present in all my personal and professional endeavors.
+                            Led youth activities and educational programs as a volunteer scout leader, developing
+                            leadership, communication, mentoring, and team coordination skills.
                         </p>
                     </article>
                 </section>
