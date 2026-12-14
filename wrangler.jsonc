@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "cv-fvila",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "cv.fvila.dev/*", "zone_name": "fvila.dev" }],
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
