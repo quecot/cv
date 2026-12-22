@@ -9,40 +9,40 @@ import "../styles/global.css";
 ---
 
 <Layout>
-    <main>
-        <h1 class="hidden">Francesc Vila Subias | Full-stack Developer</h1>
-        <div
-            class="w-[21cm] h-[29.7cm] flex space-x-[0.5cm] print:border-none border border-gray-300 print:m-0 mx-auto sm:my-4 p-[1.3cm] bg-white shadow-sm print:shadow-none"
-        >
-            <aside class="w-[5.6cm] h-full flex flex-col space-y-[0.2cm]">
-                <div class="h-[12.7cm] w-full overflow-hidden grayscale">
+    <main class="text-[16.5px] leading-[20px] tracking-[-0.01em]">
+        <div class="page grid-cols-[5.6cm_1fr]">
+            <aside class="flex flex-col gap-[0.2cm]">
+                <div class="h-[12.3cm] w-full overflow-hidden grayscale">
                     <img
-                        height="480"
+                        width="403"
+                        height="819"
                         src="/images/profile.png"
                         alt="Francesc Vila Subias"
                         class="bg-[#ECECEC] h-full w-full object-cover"
                     />
                 </div>
-                <div class="bg-[#F9F9F9] flex-grow w-full"></div>
-                <div class="bg-[#DFDFDF] flex-grow w-full"></div>
+                <div class="bg-[#F9F9F9] flex-1 w-full"></div>
+                <div class="bg-[#DFDFDF] flex-1 w-full"></div>
             </aside>
 
-            <div class="flex w-[13.2cm] flex-col space-y-3 text-[15px] leading-[1.35]">
+            <div class="page-content">
                 <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Contact Information</h2>
-
-                    <article>
-                        <p class="font-bold">Francesc Vila Subias</p>
+                    <header class="identity">
+                        <h1 class="text-[22px] leading-[26px] font-bold mb-0.5">Francesc Vila Subias</h1>
                         <p>
                             Full-stack Developer based in
                             <a href="https://japan.fvila.dev/" target="_blank">日本</a>
                         </p>
+                    </header>
+
+                    <h2>Contact Information</h2>
+                    <article class="space-y-0.5">
                         <p><a href="mailto:francesc@vilasubias.studio">francesc@vilasubias.studio</a></p>
                         <p><a href="tel:+817090562746">+81 70 9056 2746</a></p>
                         <p>Open to remote, hybrid, and relocation opportunities.</p>
                     </article>
 
-                    <nav class="flex items-center gap-1 py-2">
+                    <nav class="flex items-center gap-1 pt-2">
                         <a
                             href="https://www.linkedin.com/in/francesc-vila-full-stack-engineer/"
                             target="_blank"
@@ -63,35 +63,68 @@ import "../styles/global.css";
                 </section>
 
                 <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Professional Summary</h2>
+                    <h2>Professional Summary</h2>
 
                     <article>
                         <p>
-                            Full-stack Developer with 3+ years of experience building Java/Spring Boot microservices,
-                            Vue/Nuxt and Angular frontends, IAM applications, and B2B enterprise software. Experienced
-                            with LDAP, Active Directory authentication, PostgreSQL, Docker, CI/CD, cloud platforms, and
-                            AI integrations including OpenAI API, RAG pipelines, and vector embeddings. Focused on
-                            full-stack enterprise software roles with strong frontend ownership.
+                            Full-stack developer with 4+ years of experience building enterprise software and custom
+                            web applications. Developed Java and Spring Boot services for identity and access management,
+                            built frontends with Vue, Nuxt, and Angular, and integrated AI into document workflows.
                         </p>
                     </article>
                 </section>
 
                 <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Professional Experience</h2>
+                    <h2>Languages</h2>
 
-                    <article class="space-y-4">
-                        <section class="space-y-1">
+                    <article>
+                        <p>Spanish - Native level (C2)</p>
+                        <p>Catalan - Native level (C2)</p>
+                        <p>English - Professional level (C1)</p>
+                        <p>Japanese - Intermediate level (N3-N2)</p>
+                    </article>
+                </section>
+
+                <section>
+                    <h2>Professional Experience</h2>
+
+                    <article class="space-y-[22px]">
+                        <section>
+                            <header>
+                                <p class="font-bold">Freelance Full-stack Developer | November 2025 - Present</p>
+                            </header>
+
+                            <ul class="list-disc ml-5">
+                                <li>
+                                    Co-founded and now run Vila Subias, a web studio that secured 10+ projects
+                                    in 2026 for independent professionals and small to midsize businesses.
+                                </li>
+                                <li>
+                                    Built a visual CMS with live previews and integrated Claude and ChatGPT via
+                                    MCP for content editing.
+                                </li>
+                                <li>
+                                    Worked directly with clients on a Shopify-integrated store, photography and video
+                                    portfolios, and a website with 3D models for a Japanese family business.
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section>
                             <header>
                                 <p class="font-bold">
-                                    Full-stack Developer | Business Insights S.L. | February 2025 - Present
+                                    Full-stack Developer | Business Insights S.L.<br />February 2025 - April 2026
                                 </p>
                                 <p class="font-medium">IAM Project for Global Top-10 Insurance Company</p>
                             </header>
 
                             <ul class="list-disc ml-5">
                                 <li>
-                                    Built B2E IAM applications for a global top 10 insurance company, integrating
-                                    Active Directory authentication, LDAP directories, and enterprise identity workflows.
+                                    Supported and extended an existing B2E IAM application with Active Directory
+                                    authentication, LDAP directories, and enterprise identity workflows.
+                                </li>
+                                <li>
+                                    Maintained an API built with Python and FastAPI.
                                 </li>
                                 <li>
                                     Developed Java 8 and Java 17 microservices with Spring Boot and Tomcat JSPs for
@@ -107,79 +140,76 @@ import "../styles/global.css";
                                 </li>
                             </ul>
                         </section>
-
-                        <section class="space-y-1">
-                            <header>
-                                <p class="font-bold">Full-stack Engineer | Doctodata S.L. | July 2023 - January 2025</p>
-                            </header>
-
-                            <ul class="list-disc ml-5">
-                                <li>
-                                    Led multiple B2B Alfresco implementation projects, coordinating requirements,
-                                    development, deployment, and client delivery.
-                                </li>
-                                <li>
-                                    Delivered full-stack web applications with Angular, Vue.js, Nuxt 3, TypeScript,
-                                    Tailwind CSS, PostgreSQL, Docker, and CI/CD-oriented deployment practices.
-                                </li>
-                                <li>
-                                    Integrated AI features into enterprise document and workflow projects using OpenAI
-                                    API, RAG pipelines, and vector embeddings.
-                                </li>
-                                <li>
-                                    Developed Java 17 CLI, desktop, and Spring Boot microservice applications while
-                                    maintaining and updating legacy Java projects.
-                                </li>
-                                <li>
-                                    Mentored 4 team members during internships and implemented engineering practices
-                                    including Git, Semantic Versioning, JUnit testing, and Selenium-based quality checks.
-                                </li>
-                            </ul>
-                        </section>
-
                     </article>
                 </section>
-
             </div>
         </div>
 
-        <div
-            class="w-[21cm] h-[29.7cm] flex space-x-[0.5cm] print:border-none border border-gray-300 print:m-0 mx-auto my-4 p-[1.3cm] bg-white shadow-sm print:shadow-none"
-        >
-            <aside class="w-[2.1cm] h-full flex flex-col space-y-[0.2cm]">
-                <div class="bg-[#F9F9F9] h-[12.7cm] w-full"></div>
-                <div class="bg-[#DFDFDF] flex-grow w-full"></div>
-                <div class="bg-[#ECECEC] flex-grow w-full"></div>
+        <div class="page grid-cols-[2.1cm_1fr]">
+            <aside aria-hidden="true" class="flex flex-col gap-[0.2cm]">
+                <div class="bg-[#F9F9F9] h-[12.3cm] w-full"></div>
+                <div class="bg-[#DFDFDF] flex-1 w-full"></div>
+                <div class="bg-[#ECECEC] flex-1 w-full"></div>
             </aside>
 
-            <div class="flex w-[16cm] flex-col space-y-[0.7cm] text-[16px] leading-[1.35]">
+            <div class="page-content">
                 <section>
-                    <article>
-                        <section class="space-y-1">
-                            <header>
-                                <p class="font-bold">
-                                    Full-stack Developer, Freelance | Media Arts Studio | June 2022 - April 2023
-                                </p>
-                            </header>
+                    <header>
+                        <p class="font-bold">Full-stack Engineer | Doctodata S.L. | July 2023 - February 2025</p>
+                    </header>
 
-                            <ul class="list-disc ml-5">
-                                <li>
-                                    Modernized a full-stack dubbing project management application with React, Vue, Nuxt
-                                    3, Supabase, PostgreSQL, Docker-based local testing, and improved UI/UX.
-                                </li>
-                                <li>
-                                    Engineered a web application for SRT subtitle matching across media projects,
-                                    improving matching accuracy and workflow efficiency.
-                                </li>
-                            </ul>
-                        </section>
-                    </article>
+                    <ul class="list-disc ml-5">
+                        <li>
+                            Led multiple B2B Alfresco implementation projects, coordinating requirements,
+                            development, deployment, and client delivery.
+                        </li>
+                        <li>
+                            Delivered full-stack web applications with Angular, Vue.js, Nuxt 3, TypeScript,
+                            Tailwind CSS, PostgreSQL, Docker, and CI/CD-oriented deployment practices.
+                        </li>
+                        <li>
+                            Integrated AI features into enterprise document and workflow projects using OpenAI
+                            API, RAG pipelines, and vector embeddings.
+                        </li>
+                        <li>
+                            Used Python for machine learning, including computer vision models to detect and
+                            classify documents.
+                        </li>
+                        <li>
+                            Developed Java 17 CLI, desktop, and Spring Boot microservice applications while
+                            maintaining and updating legacy Java projects.
+                        </li>
+                        <li>
+                            Mentored 4 team members during internships and implemented engineering practices
+                            including Git, Semantic Versioning, JUnit testing, and
+                            <span class="whitespace-nowrap">Selenium-based quality checks.</span>
+                        </li>
+                    </ul>
                 </section>
 
                 <section>
-                    <h2 class="font-bold mb-1 text-[17px]">Technical Skills</h2>
+                    <header>
+                        <p class="font-bold">
+                            Full-stack Developer, Freelance | Media Arts Studio | June 2022 - April 2023
+                        </p>
+                    </header>
 
-                    <article class="space-y-1">
+                    <ul class="list-disc ml-5">
+                        <li>
+                            Modernized a full-stack dubbing project management application with React, Vue, Nuxt
+                            3, Supabase, PostgreSQL, Docker-based local testing, and improved UI/UX.
+                        </li>
+                        <li>
+                            Engineered a web application for SRT subtitle matching across media projects,
+                            improving matching accuracy and workflow efficiency.
+                        </li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Technical Skills</h2>
+
+                    <article class="space-y-0.5">
                         <p><span class="font-bold">Languages:</span> Java, TypeScript, JavaScript, Python, C, C#, Bash</p>
                         <p>
                             <span class="font-bold">Frontend:</span> Vue.js, Nuxt, Angular, React, Next.js, HTML, CSS,
@@ -192,22 +222,23 @@ import "../styles/global.css";
                         <p><span class="font-bold">Databases:</span> PostgreSQL, SQLite, MySQL, MongoDB, Supabase</p>
                         <p>
                             <span class="font-bold">DevOps & Cloud:</span> Docker, Git, GitHub, CI/CD, AWS, Azure,
-                            Google Cloud Platform, Linux
+                            <span class="whitespace-nowrap">Google Cloud Platform, Linux</span>
                         </p>
                         <p>
                             <span class="font-bold">Testing & Quality:</span> JUnit, Selenium, Vitest, ESLint, Prettier,
                             Semantic Versioning
                         </p>
-                        <p><span class="font-bold">AI & Search:</span> OpenAI API, RAG, Vector Embeddings, ChatGPT API</p>
+                        <p><span class="font-bold">AI & Search:</span> OpenAI API, RAG, Vector Embeddings, ChatGPT API, MCP</p>
+                        <p><span class="font-bold">E-commerce:</span> Shopify</p>
                         <p>
                             <span class="font-bold">Enterprise:</span> Alfresco, IAM, LDAP, Active Directory,
-                            Enterprise Software, B2B, Document Management
+                            Enterprise Software, B2B, <span class="whitespace-nowrap">Document Management</span>
                         </p>
                     </article>
                 </section>
 
                 <section>
-                    <h2 class="font-bold mb-1 text-[16px]">Education</h2>
+                    <h2>Education</h2>
 
                     <article class="flex flex-col space-y-1">
                         <span>
@@ -226,18 +257,7 @@ import "../styles/global.css";
                 </section>
 
                 <section>
-                    <h2 class="font-bold mb-1 text-[16px]">Languages</h2>
-
-                    <article>
-                        <p>Spanish - Native level (C2)</p>
-                        <p>Catalan - Native level (C2)</p>
-                        <p>English - Professional level (C1)</p>
-                        <p>Japanese - Intermediate level (N3-N2)</p>
-                    </article>
-                </section>
-
-                <section>
-                    <h2 class="font-bold mb-1 text-[16px]">Volunteer Experience</h2>
+                    <h2>Volunteer Experience</h2>
 
                     <article>
                         <p class="font-medium">Branch Leader | Agrupament Escolta i Guia Sant Ignasi | 2019 - 2021</p>
@@ -249,5 +269,217 @@ import "../styles/global.css";
                 </section>
             </div>
         </div>
+
+        <div class="download-area print:hidden">
+            <a class="download" href="/Francesc-Vila-Subias-CV.pdf" download aria-label="Download CV (PDF)">
+                <svg
+                    width="21"
+                    height="21"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                >
+                    <g class="download-icon">
+                        <path d="M12 3v12m-5-5 5 5 5-5" />
+                        <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+                    </g>
+                    <path class="check" d="m5 12 4.5 4.5L19 7" />
+                </svg>
+            </a>
+        </div>
     </main>
 </Layout>
+
+<style>
+    main {
+        --sheet-width: 21cm;
+        --sheet-padding: 1.3cm;
+    }
+
+    .page {
+        display: grid;
+        column-gap: 0.5cm;
+        width: var(--sheet-width);
+        height: 29.7cm;
+        padding: var(--sheet-padding);
+        margin: 1rem auto;
+        background: white;
+        box-shadow: 0 0 0 1px #d1d5dc, 0 1px 3px #0001;
+    }
+
+    .page-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    h2 {
+        font-size: 18px;
+        line-height: 22px;
+        font-weight: bold;
+    }
+
+    h2,
+    header {
+        margin-bottom: 5px;
+    }
+
+    .identity {
+        margin-bottom: 10px;
+    }
+
+    li + li {
+        margin-top: 3px;
+    }
+
+    .download-area {
+        position: fixed;
+        top: max(1rem, env(safe-area-inset-top));
+        right: max(1rem, env(safe-area-inset-right));
+    }
+
+    @media screen and (width < 960px) {
+        main {
+            --sheet-gap: 12px;
+            --sheet-scale: min(1, (100vw - 2 * var(--sheet-gap)) / var(--sheet-width));
+            --button-inset: 6px;
+            --button-size: clamp(22px, 6.5vw, 44px);
+            display: grid;
+            gap: var(--sheet-gap);
+            width: min(100% - 2 * var(--sheet-gap), var(--sheet-width));
+            margin-inline: auto;
+            padding-block: var(--sheet-gap);
+        }
+
+        .page {
+            zoom: var(--sheet-scale);
+            margin-block: 0;
+            /* Keep the fixed button clear of text without changing line breaks. */
+            --clearance: max(0px, (var(--button-size) + var(--button-inset) + 2px) / var(--sheet-scale) - var(--sheet-padding));
+            padding-left: calc(var(--sheet-padding) - var(--clearance));
+            padding-right: calc(var(--sheet-padding) + var(--clearance));
+        }
+
+        /* Keep the button at full size when CSS can't divide two lengths directly. */
+        @supports not (zoom: calc(1px / 1px)) {
+            main {
+                --sheet-scale: min(1, tan(atan2(100vw - 2 * var(--sheet-gap), var(--sheet-width))));
+            }
+        }
+
+        .download-area {
+            top: max(var(--sheet-gap) + var(--button-inset), env(safe-area-inset-top));
+            right: calc(max(var(--sheet-gap), (100% - var(--sheet-width)) / 2, env(safe-area-inset-right)) + var(--button-inset));
+        }
+
+        .download-area .download {
+            position: relative;
+            width: var(--button-size);
+            height: auto;
+            aspect-ratio: 1;
+        }
+
+        .download svg {
+            width: 55%;
+            height: 55%;
+        }
+
+        .download::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            translate: -50% -50%;
+            width: 44px;
+            height: 44px;
+        }
+    }
+
+    .download {
+        --spring: cubic-bezier(0.32, 1.65, 0.46, 1);
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border: 1px solid #dededb;
+        border-radius: 50%;
+        background: #fff;
+        color: #292927;
+        box-shadow: 0 1px 3px #0000000a;
+        transition: background-color 180ms, scale 250ms var(--spring);
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .download:focus-visible {
+        outline: 2px solid #1d65dd;
+        outline-offset: 3px;
+    }
+
+    @media (hover: hover) {
+        .download:hover {
+            background: #f3f3f1;
+        }
+    }
+
+    .download:active {
+        scale: 0.9;
+        transition-duration: 85ms;
+    }
+
+    .download-icon,
+    .check {
+        transform-origin: center;
+        transition: opacity 130ms, transform 260ms var(--spring);
+    }
+
+    .check,
+    .download.started .download-icon {
+        opacity: 0;
+        transform: scale(0.55) rotate(-16deg);
+    }
+
+    .download.started .check {
+        opacity: 1;
+        transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .download,
+        .download-icon,
+        .check {
+            transition: none;
+        }
+    }
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+
+    @media print {
+        .page {
+            print-color-adjust: exact;
+            margin: 0;
+            box-shadow: none;
+        }
+
+        .page + .page {
+            break-before: page;
+        }
+    }
+</style>
+
+<script>
+    const download = document.querySelector(".download");
+    let reset: number;
+    download?.addEventListener("click", () => {
+        window.clearTimeout(reset);
+        download.classList.add("started");
+        reset = window.setTimeout(() => download.classList.remove("started"), 1200);
+    });
+</script>
