@@ -1,0 +1,352 @@
+---
+import Layout from "./Layout.astro";
+import LinkedinIcon from "../components/LinkedinIcon.astro";
+import GithubIcon from "../components/GithubIcon.astro";
+import XIcon from "../components/XIcon.astro";
+import WebsiteIcon from "../components/WebsiteIcon.astro";
+
+import "../styles/global.css";
+
+interface Props {
+    variant: "original" | "minimal" | "ja";
+}
+
+const { variant } = Astro.props;
+const japanese = variant === "ja";
+const plain = variant !== "original";
+const pdf = {
+    original: "/Francesc-Vila-Subias-CV.pdf",
+    minimal: "/Francesc-Vila-Subias-CV-minimal.pdf",
+    ja: "/Francesc-Vila-Subias-CV-ja.pdf",
+}[variant];
+---
+
+<Layout lang={japanese ? "ja" : "en"} showPortrait={!plain}>
+    <main class:list={["text-[16.5px] tracking-[-0.01em]", plain ? "plain" : "leading-[20px]", { japanese }]}>
+        <div class:list={["page", !plain && "grid-cols-[5.6cm_1fr]"]}>
+            {!plain && (
+                <aside class="flex flex-col gap-[0.2cm]">
+                    <div class="h-[12.3cm] w-full overflow-hidden grayscale">
+                        <img
+                            width="403"
+                            height="819"
+                            src="/images/profile.png"
+                            alt="Francesc Vila Subias"
+                            class="bg-[#ECECEC] h-full w-full object-cover"
+                        />
+                    </div>
+                    <div class="bg-[#F9F9F9] flex-1 w-full"></div>
+                    <div class="bg-[#DFDFDF] flex-1 w-full"></div>
+                </aside>
+            )}
+
+            <div class="page-content">
+                <section>
+                    <header class="identity">
+                        <h1 class="text-[22px] leading-[26px] font-bold mb-0.5">Francesc Vila Subias</h1>
+                        <p>
+                            {japanese ? "フルスタックエンジニア｜" : "Full-stack Developer based in "}<a
+                                href="https://japan.fvila.dev/"
+                                target="_blank"
+                            >{japanese ? "日本在住" : "日本"}</a>
+                        </p>
+                    </header>
+
+                    <h2>{japanese ? "連絡先" : "Contact Information"}</h2>
+                    <article class="space-y-0.5">
+                        <p><a href="mailto:francesc@vilasubias.studio">francesc@vilasubias.studio</a></p>
+                        <p><a href="tel:+817090562746">+81 70 9056 2746</a></p>
+                        <p>
+                            {japanese
+                                ? "リモート勤務・ハイブリッド勤務可。転居も応相談。"
+                                : "Open to remote, hybrid, and relocation opportunities."}
+                        </p>
+                    </article>
+
+                    <nav class="flex items-center gap-1 pt-2">
+                        <a
+                            href="https://www.linkedin.com/in/francesc-vila-full-stack-engineer/"
+                            target="_blank"
+                            aria-label="LinkedIn"
+                        >
+                            <LinkedinIcon />
+                        </a>
+                        <a href="https://github.com/quecot/" target="_blank" aria-label="GitHub">
+                            <GithubIcon />
+                        </a>
+                        <a href="https://x.com/__queco" target="_blank" aria-label="X">
+                            <XIcon />
+                        </a>
+                        <a href="https://fvila.dev" target="_blank" aria-label={japanese ? "ポートフォリオ" : "Portfolio"}>
+                            <WebsiteIcon />
+                        </a>
+                    </nav>
+                </section>
+
+                <slot name="first" />
+            </div>
+        </div>
+
+        <div class:list={["page", !plain && "grid-cols-[2.1cm_1fr]"]}>
+            {!plain && (
+                <aside aria-hidden="true" class="flex flex-col gap-[0.2cm]">
+                    <div class="bg-[#F9F9F9] h-[12.3cm] w-full"></div>
+                    <div class="bg-[#DFDFDF] flex-1 w-full"></div>
+                    <div class="bg-[#ECECEC] flex-1 w-full"></div>
+                </aside>
+            )}
+
+            <div class="page-content">
+                <slot name="second" />
+            </div>
+        </div>
+
+        <div class="download-area print:hidden">
+            <a
+                class="download"
+                href={pdf}
+                download
+                aria-label={japanese ? "職務経歴書をPDFでダウンロード" : "Download CV (PDF)"}
+            >
+                <svg
+                    width="21"
+                    height="21"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                >
+                    <g class="download-icon">
+                        <path d="M12 3v12m-5-5 5 5 5-5" />
+                        <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+                    </g>
+                    <path class="check" d="m5 12 4.5 4.5L19 7" />
+                </svg>
+            </a>
+        </div>
+    </main>
+</Layout>
+
+<style>
+    main {
+        --sheet-width: 21cm;
+        --sheet-padding: 1.3cm;
+    }
+
+    .plain {
+        --sheet-padding: 1.5cm;
+        line-height: 22px;
+        text-wrap: pretty;
+    }
+
+    .plain .page-content .identity {
+        margin-bottom: 16px;
+    }
+
+    .plain .page:first-child :global(h2) {
+        margin-bottom: 7px;
+    }
+
+    .plain .page:first-child :global(li + li) {
+        margin-top: 6px;
+    }
+
+    .plain :global(.keep-together) {
+        white-space: nowrap;
+    }
+
+    .page {
+        display: grid;
+        column-gap: 0.5cm;
+        width: var(--sheet-width);
+        height: 29.7cm;
+        padding: var(--sheet-padding);
+        margin: 1rem auto;
+        background: white;
+        box-shadow: 0 0 0 1px #d1d5dc, 0 1px 3px #0001;
+    }
+
+    .page-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .page-content :global(h2) {
+        font-size: 18px;
+        line-height: 22px;
+        font-weight: bold;
+    }
+
+    .page-content :global(h2),
+    .page-content :global(header) {
+        margin-bottom: 5px;
+    }
+
+    .page-content .identity {
+        margin-bottom: 10px;
+    }
+
+    .page-content :global(li + li) {
+        margin-top: 3px;
+    }
+
+    .japanese {
+        font-family: Arial, "Hiragino Sans", "Yu Gothic", "Noto Sans JP", Meiryo, sans-serif;
+        font-size: 15px;
+        line-height: 23px;
+        letter-spacing: normal;
+        line-break: strict;
+        text-autospace: no-autospace;
+    }
+
+    .download-area {
+        position: fixed;
+        top: max(1rem, env(safe-area-inset-top));
+        right: max(1rem, env(safe-area-inset-right));
+    }
+
+    @media screen and (width < 960px) {
+        main {
+            --sheet-gap: 12px;
+            --sheet-scale: min(1, (100vw - 2 * var(--sheet-gap)) / var(--sheet-width));
+            --button-inset: 6px;
+            --button-size: clamp(22px, 6.5vw, 44px);
+            display: grid;
+            gap: var(--sheet-gap);
+            width: min(100% - 2 * var(--sheet-gap), var(--sheet-width));
+            margin-inline: auto;
+            padding-block: var(--sheet-gap);
+        }
+
+        .page {
+            zoom: var(--sheet-scale);
+            margin-block: 0;
+            /* Keep the fixed button clear of text without changing line breaks. */
+            --clearance: max(0px, (var(--button-size) + var(--button-inset) + 2px) / var(--sheet-scale) - var(--sheet-padding));
+            padding-left: calc(var(--sheet-padding) - var(--clearance));
+            padding-right: calc(var(--sheet-padding) + var(--clearance));
+        }
+
+        /* Keep the button at full size when CSS can't divide two lengths directly. */
+        @supports not (zoom: calc(1px / 1px)) {
+            main {
+                --sheet-scale: min(1, tan(atan2(100vw - 2 * var(--sheet-gap), var(--sheet-width))));
+            }
+        }
+
+        .download-area {
+            top: max(var(--sheet-gap) + var(--button-inset), env(safe-area-inset-top));
+            right: calc(max(var(--sheet-gap), (100% - var(--sheet-width)) / 2, env(safe-area-inset-right)) + var(--button-inset));
+        }
+
+        .download-area .download {
+            position: relative;
+            width: var(--button-size);
+            height: auto;
+            aspect-ratio: 1;
+        }
+
+        .download svg {
+            width: 55%;
+            height: 55%;
+        }
+
+        .download::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            translate: -50% -50%;
+            width: 44px;
+            height: 44px;
+        }
+    }
+
+    .download {
+        --spring: cubic-bezier(0.32, 1.65, 0.46, 1);
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border: 1px solid #dededb;
+        border-radius: 50%;
+        background: #fff;
+        color: #292927;
+        box-shadow: 0 1px 3px #0000000a;
+        transition: background-color 180ms, scale 250ms var(--spring);
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .download:focus-visible {
+        outline: 2px solid #1d65dd;
+        outline-offset: 3px;
+    }
+
+    @media (hover: hover) {
+        .download:hover {
+            background: #f3f3f1;
+        }
+    }
+
+    .download:active {
+        scale: 0.9;
+        transition-duration: 85ms;
+    }
+
+    .download-icon,
+    .check {
+        transform-origin: center;
+        transition: opacity 130ms, transform 260ms var(--spring);
+    }
+
+    .check,
+    .download.started .download-icon {
+        opacity: 0;
+        transform: scale(0.55) rotate(-16deg);
+    }
+
+    .download.started .check {
+        opacity: 1;
+        transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .download,
+        .download-icon,
+        .check {
+            transition: none;
+        }
+    }
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+
+    @media print {
+        .page {
+            print-color-adjust: exact;
+            margin: 0;
+            box-shadow: none;
+        }
+
+        .page + .page {
+            break-before: page;
+        }
+    }
+</style>
+
+<script>
+    const download = document.querySelector(".download");
+    let reset: number;
+    download?.addEventListener("click", () => {
+        window.clearTimeout(reset);
+        download.classList.add("started");
+        reset = window.setTimeout(() => download.classList.remove("started"), 1200);
+    });
+</script>

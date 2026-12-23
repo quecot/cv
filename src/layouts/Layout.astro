@@ -1,34 +1,47 @@
 ---
+interface Props {
+    showPortrait?: boolean;
+    lang?: "en" | "ja";
+}
+
+const { showPortrait = true, lang = "en" } = Astro.props;
+const japanese = lang === "ja";
 const social = {
-    title: "Francesc Vila Subias · CV",
-    description: "I’m a full-stack developer based in Aichi, Japan. I build websites and custom tools and use AI to test new ideas.",
+    title: japanese ? "Francesc Vila Subias｜職務経歴書" : "Francesc Vila Subias · CV",
+    description: japanese
+        ? "愛知県在住のフルスタックエンジニア、Francesc Vila Subiasの職務経歴書。業務システムやWebサイトの開発、文書処理へのAI導入を経験。"
+        : "I’m a full-stack developer based in Aichi, Japan. I build websites and custom tools and use AI to test new ideas.",
     url: "https://cv.fvila.dev/",
     image: "https://cv.fvila.dev/og.png",
     alt: "A black-and-white portrait of Francesc Vila Subias beside his name and role as a full-stack developer.",
 };
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width" />
         <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
         <meta name="generator" content={Astro.generator} />
-        <title>Francesc Vila Subias | Full-stack developer</title>
+        <title>{japanese ? social.title : "Francesc Vila Subias | Full-stack developer"}</title>
         <meta property="og:type" content="website" />
-        <meta property="og:url" content={social.url} />
         <meta property="og:title" content={social.title} />
         <meta property="og:description" content={social.description} />
-        <meta property="og:image" content={social.image} />
-        <meta property="og:image:type" content="image/png" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content={social.alt} />
-        <meta name="twitter:card" content="summary_large_image" />
+        {showPortrait && (
+            <>
+                <meta property="og:url" content={social.url} />
+                <meta property="og:image" content={social.image} />
+                <meta property="og:image:type" content="image/png" />
+                <meta property="og:image:width" content="1200" />
+                <meta property="og:image:height" content="630" />
+                <meta property="og:image:alt" content={social.alt} />
+                <meta name="twitter:image" content={social.image} />
+                <meta name="twitter:image:alt" content={social.alt} />
+            </>
+        )}
+        <meta name="twitter:card" content={showPortrait ? "summary_large_image" : "summary"} />
         <meta name="twitter:title" content={social.title} />
         <meta name="twitter:description" content={social.description} />
-        <meta name="twitter:image" content={social.image} />
-        <meta name="twitter:image:alt" content={social.alt} />
         <style>
             * {
                 font-family: Arial, Helvetica, sans-serif;
